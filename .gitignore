@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Model artifacts and generated reports
+reports/*.png
+reports/metrics.json
+
+# Streamlit
+.streamlit/secrets.toml
